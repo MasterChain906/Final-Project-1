@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CineVault – Genres</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CINE<span>VAULT</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li>
+        <li class="nav-item"><a class="nav-link active" href="genres.html">Genres</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header text-center">
+  <div class="container">
+    <div class="section-eyebrow justify-content-center">Discover</div>
+    <h1 class="page-title">Genres</h1>
+    <p class="page-sub">Every story has a soul. Find yours.</p>
+  </div>
+</div>
+
+<!-- GENRE CARDS -->
+<section class="section-dark py-5">
+  <div class="container">
+    <div class="row g-4" id="genreGrid">
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="genre-card" data-genre="Action" style="--gc:#e74c3c;">
+          <div class="genre-card-img" style="background-image:url('https://imgs.search.brave.com/x_fHeEbrnW0kBt8r5S0WRxW1X0oQrWvvbhf94_Z_0xg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMjgv/NTc0Lzg3Ny9zbWFs/bC9hY3Rpb24tc2hv/dC13aXRoLW1hbi1v/bi10aGUtcnVuLWR5/bmFtaWMtc2NlbmUt/aW4tYWN0aW9uLW1v/dmllLWJsb2NrYnVz/dGVyLXN0eWxlLWdl/bmVyYXRlZC1haS1w/aG90by5qcGc')"></div>
+          <div class="genre-card-body">
+            <i class="bi bi-crosshair genre-icon"></i>
+            <h5 class="genre-name">Action</h5>
+            <p class="genre-count">2 movies</p>
+            <a href="movies.html" class="genre-link">Explore <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="genre-card" data-genre="Drama" style="--gc:#9b59b6;">
+          <div class="genre-card-img" style="background-image:url('https://imgs.search.brave.com/AfahJxN7Fg670Z1j4blQ9FwATn8DMYMCoblD5o3InSk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9peS5r/b21tZXJzYW50LnJ1/L0lzc3Vlcy5waG90/by9ORVdTLzIwMjIv/MTAvMTcvS01PXzE3/ODM4NV8wMzU5N18x/X3QyMjJfMTMzNzUx/LmpwZw')"></div>
+          <div class="genre-card-body">
+            <i class="bi bi-person-heart genre-icon"></i>
+            <h5 class="genre-name">Drama</h5>
+            <p class="genre-count">4 movies</p>
+            <a href="movies.html" class="genre-link">Explore <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="genre-card" data-genre="Sci-Fi" style="--gc:#3498db;">
+          <div class="genre-card-img" style="background-image:url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=400&auto=format&q=70')"></div>
+          <div class="genre-card-body">
+            <i class="bi bi-stars genre-icon"></i>
+            <h5 class="genre-name">Sci-Fi</h5>
+            <p class="genre-count">2 movies</p>
+            <a href="movies.html" class="genre-link">Explore <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="genre-card" data-genre="Thriller" style="--gc:#c0392b;">
+          <div class="genre-card-img" style="background-image:url('https://imgs.search.brave.com/PO8YvU9blAARWkq5qPIlBHPDJ0DBRjn9URFQK4qQ4jU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTMy/MTE3MjI5Ny9mci9w/aG90by9ob21tZS1y/JUMzJUE5dHJvLWVu/LWNyYXZhdGUtZXQt/Y2hhcGVhdS1mdW1h/bnQuanBnP3M9NjEy/eDYxMiZ3PTAmaz0y/MCZjPV9kLVFtQzFk/TkthUG9Nak9VNEJY/Y0tmNXhMOXJJNXR4/UVNjWkVUa3AyX2M9')"></div>
+          <div class="genre-card-body">
+            <i class="bi bi-eye-fill genre-icon"></i>
+            <h5 class="genre-name">Thriller</h5>
+            <p class="genre-count">2 movies</p>
+            <a href="movies.html" class="genre-link">Explore <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="genre-card" data-genre="Comedy" style="--gc:#f39c12;">
+          <div class="genre-card-img" style="background-image:url('https://imgs.search.brave.com/Rl0vCgUzB5N5X7VZsi6gqjcrL8nfUxMji18pVEihrYU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ub2Zp/bG1zY2hvb2wuY29t/L21lZGlhLWxpYnJh/cnkvY29tZWR5LWdl/bnJlLnBuZz9pZD0z/NDA2NzUwNCZ3aWR0/aD0xMjQ1JmhlaWdo/dD03MDAmcXVhbGl0/eT01MCZjb29yZGlu/YXRlcz0wLDAsMCwx/MjQ')"></div>
+          <div class="genre-card-body">
+            <i class="bi bi-emoji-laughing-fill genre-icon"></i>
+            <h5 class="genre-name">Comedy</h5>
+            <p class="genre-count">3 movies</p>
+            <a href="movies.html" class="genre-link">Explore <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="genre-card" data-genre="Horror" style="--gc:#636363;">
+          <div class="genre-card-img" style="background-image:url('https://imgs.search.brave.com/2v3l7jIHoKIuZIA3BcpRtxDGBIF_AHmAw0l7nGJ5aQQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzUv/OTkyLzA2OC9zbWFs/bC9ob3Jyb3ItbXlz/dGVyeS1hbmQtc2hh/ZG93LW9mLWEtd29t/YW4tb24tYS13aW5k/b3ctZm9yLWZlYXIt/ZXNjYXBlLW9yLW5p/Z2h0bWFyZS1kYXJr/LWhhbmRzLWFuZC1h/LWdob3N0LWdpcmwt/b3ItcGVyc29uLXdp/dGgtcGFyYW5vcm1h/bC1hY3Rpdml0eS1z/cG9va3ktYmVoYXZp/b3Itb3Itc3RyYW5n/ZS1tb3ZlbWVudC1p/bi1hLXN0dWRpby1w/aG90by5qcGc')"></div>
+          <div class="genre-card-body">
+            <p class="genre-icon">💀</p>
+            <h5 class="genre-name">Horror</h5>
+            <p class="genre-count">1 movie</p>
+            <a href="movies.html" class="genre-link">Explore <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="genre-card" data-genre="Romance" style="--gc:#e91e63;">
+          <div class="genre-card-img" style="background-image:url('https://imgs.search.brave.com/KyLmoJJFtmqLCSpGZUjaXV0pGgq-tP7zNkwWgQtnWi4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cHJlbWl1bWJlYXQu/Y29tL2Jsb2cvd3At/Y29udGVudC91cGxv/YWRzLzIwMjAvMDQv/dGl0YW5pYy1jb3Zl/ci5qcGc_dz04NzUm/aD00OTAmY3JvcD0x')"></div>
+          <div class="genre-card-body">
+            <i class="bi bi-balloon-heart-fill genre-icon"></i>
+            <h5 class="genre-name">Romance</h5>
+            <p class="genre-count">1 movie</p>
+            <a href="movies.html" class="genre-link">Explore <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="genre-card" data-genre="Animation" style="--gc:#27ae60;">
+          <div class="genre-card-img" style="background-image:url('https://imgs.search.brave.com/P2GNPvh-bPiOAxQeWwejV77NalWJ5dI3zwLW78dBsJM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9taWNr/ZXktbW91c2UtY2Fy/dG9vbi1jaGFyYWN0/ZXItY3JlYXRlZC13/YWx0LWRpc25leS1h/bmltYXRpb24tc3R1/ZGlvcy13aG8tc2Vy/dmVzLWFzLW1hc2Nv/dC13YWx0LWRpc25l/eS0yMDcxNjUyMzMu/anBn')"></div>
+          <div class="genre-card-body">
+            <i class="bi bi-palette-fill genre-icon"></i>
+            <h5 class="genre-name">Animation</h5>
+            <p class="genre-count">2 movie</p>
+            <a href="movies.html" class="genre-link">Explore <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GENRE SPOTLIGHT -->
+<section class="section-mid py-5">
+  <div class="container">
+    <div class="section-eyebrow">Deep Dive</div>
+    <h2 class="section-title mb-4">Genre <span>Spotlight</span></h2>
+    <div class="row align-items-center g-4">
+      <div class="col-md-6">
+        <div class="spotlight-box">
+          <span class="badge-genre mb-3 d-inline-block">Sci-Fi</span>
+          <h3 style="font-family:var(--font-head);font-size:1.8rem;letter-spacing:2px;margin-bottom:1rem;">Science Fiction — The Genre of Ideas</h3>
+          <p style="color:var(--muted);font-size:0.95rem;line-height:1.8">From galaxy-spanning epics to intimate explorations of consciousness, sci-fi asks the questions that define our future. Explore stories that challenge reality, technology, and what it means to be human.</p>
+          <ul class="spotlight-list mt-3">
+            <li><i class="bi bi-check-circle-fill"></i> Mind-bending narratives</li>
+            <li><i class="bi bi-check-circle-fill"></i> Visionary world-building</li>
+            <li><i class="bi bi-check-circle-fill"></i> Philosophical depth</li>
+          </ul>
+          <a href="movies.html" class="btn btn-cine mt-3">Browse Sci-Fi</a>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="spotlight-visual">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&auto=format&q=70" alt="Sci-Fi"/>
+          <div class="spotlight-visual-overlay">
+            <p class="spotlight-quote" style="color:white;"><em>"Space is big. Really big."</em><br/><small style="color: grey;">— The Hitchhiker's Guide</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer py-4">
+  <div class="container text-center">
+    <a href="index.html" class="footer-brand">CINE<span>VAULT</span></a>
+    <hr class="footer-hr"/>
+    <p class="text-center footer-copy mb-0">&copy; 2026 Astana IT University <br>Azamat Tagay<br> ST-2403</p>
+  </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/genres.js"></script>
+</body>
+</html>

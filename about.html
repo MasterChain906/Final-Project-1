@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CineVault – About</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CINE<span>VAULT</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li>
+        <li class="nav-item"><a class="nav-link" href="genres.html">Genres</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header text-center">
+  <div class="container">
+    <h1 class="page-title">About CineVault</h1>
+    <p class="page-sub">Built by film lovers, for film lovers.</p>
+  </div>
+</div>
+
+<!-- MISSION -->
+<section class="section-dark py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-md-6">
+        <h2 class="section-title">Our <span>Mission</span></h2>
+        <p class="about-body">CineVault was born out of a simple idea: everyone deserves a place to discover great cinema. We believe that movies aren't just entertainment — they're windows into other lives, other eras, and other possibilities.</p>
+        <p class="about-body">Our curated database spans decades and continents, bringing together classics, cult favourites, hidden gems, and the latest releases under one roof.</p>
+        <div class="row g-3 mt-2">
+          <div class="col-6">
+            <div class="about-card"><i class="bi bi-film"></i><h6>1200+ Films</h6></div>
+          </div>
+          <div class="col-6">
+            <div class="about-card"><i class="bi bi-people-fill"></i><h6>2.5M+ Users</h6></div>
+          </div>
+          <div class="col-6">
+            <div class="about-card"><i class="bi bi-star-fill"></i><h6>98K+ Reviews</h6></div>
+          </div>
+          <div class="col-6">
+            <div class="about-card"><i class="bi bi-globe2"></i><h6>150+ Countries</h6></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="film-strip">
+          <div class="fs-hole"></div>
+          <div class="fs-frame">Drama</div>
+          <div class="fs-frame">Sci-Fi</div>
+          <div class="fs-frame">Thriller</div>
+          <div class="fs-hole"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- VALUES ACCORDION -->
+<section class="section-dark py-5">
+  <div class="container">
+    <h2 class="section-title text-center mb-4">Our <span>Values</span></h2>
+    <div class="accordion accordion-cine" id="valuesAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#val1">
+            <i class="bi bi-eye me-2"></i> Authenticity First
+          </button>
+        </h2>
+        <div id="val1" class="accordion-collapse collapse show" data-bs-parent="#valuesAccordion">
+          <div class="accordion-body">We never promote films we haven't verified. Every review is real, every rating is earned, and our recommendations come from genuine passion — not sponsorships.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#val2">
+            <i class="bi bi-globe2 me-2"></i> Global Cinema
+          </button>
+        </h2>
+        <div id="val2" class="accordion-collapse collapse" data-bs-parent="#valuesAccordion">
+          <div class="accordion-body">Hollywood is just one part of cinema's world. We celebrate Korean dramas, French New Wave, Nigerian Nollywood, and everything in between.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#val3">
+            <i class="bi bi-people-fill me-2"></i> Community Driven
+          </button>
+        </h2>
+        <div id="val3" class="accordion-collapse collapse" data-bs-parent="#valuesAccordion">
+          <div class="accordion-body">Our users shape the platform. From ratings and watchlists to forum debates and curated lists — CineVault is a living, breathing community of film enthusiasts.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer py-4">
+  <div class="container text-center">
+    <span class="navbar-brand">CINE<span>VAULT</span></span>
+    <hr class="footer-hr"/>
+    <p class="text-center footer-copy mb-0">&copy; 2026 Astana IT University <br>Azamat Tagay<br> ST-2403</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
